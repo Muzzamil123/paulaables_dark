@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paula Ables Interiors | Award-Winning Residential Design · Austin, TX</title>
+  <meta name="description" content="Paula Ables Interiors crafts award-winning residential interiors for Austin's most discerning homeowners. New construction, remodels, and full-service design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__logo">Paula Ables Interiors</a>
+      <nav class="nav__links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="nav__cta">Schedule a Consultation</a>
+      </nav>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="#work" class="mobile-nav__link">Work</a>
+    <a href="#about" class="mobile-nav__link">About</a>
+    <a href="#process" class="mobile-nav__link">Process</a>
+    <a href="#contact" class="mobile-nav__link mobile-nav__cta">Schedule a Consultation</a>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="heroSection">
+    <canvas id="tubesCanvas" class="hero__tubes"></canvas>
+    <div class="hero__bg">
+      <!-- Placeholder: swap for a real project photo -->
+      <img
+        src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1800&q=80"
+        alt="Paula Ables Interiors — Zilker Modern Living Room, Austin TX"
+        class="hero__img"
+      />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Austin, Texas · Residential Interior Design</p>
+      <h1 class="hero__headline">Spaces Designed for<br><em>the Way You Actually Live</em></h1>
+      <p class="hero__sub">Award-winning interiors for Austin's most discerning homeowners.<br>New construction to full remodels — handled with precision.</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Schedule a Consultation</a>
+        <a href="#work" class="btn btn--ghost">View Our Work</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST BAR
+  ============================================================ -->
+  <section class="trust">
+    <div class="trust__inner">
+      <div class="trust__item">
+        <span class="trust__number">10+</span>
+        <span class="trust__label">Years of Experience</span>
+      </div>
+      <div class="trust__divider"></div>
+      <div class="trust__item">
+        <span class="trust__number">100+</span>
+        <span class="trust__label">Projects Completed</span>
+      </div>
+      <div class="trust__divider"></div>
+      <div class="trust__item">
+        <span class="trust__number">RID</span>
+        <span class="trust__label">Registered Interior Designer · Texas</span>
+      </div>
+      <div class="trust__divider"></div>
+      <div class="trust__item">
+        <span class="trust__number">Award</span>
+        <span class="trust__label">Winning Design Firm</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PORTFOLIO GRID
+  ============================================================ -->
+  <section class="work" id="work">
+    <div class="section-header">
+      <p class="section-eyebrow">Selected Work</p>
+      <h2 class="section-title">Recent Projects</h2>
+      <p class="section-sub">From Zilker to Westlake — every project is a collaboration built around how you want to feel at home.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="grid__item grid__item--large">
+        <div class="grid__img-wrap">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80" alt="Zilker Modern — Austin TX" loading="lazy" />
+        </div>
+        <div class="grid__info">
+          <h3>Zilker Modern</h3>
+          <p>New Construction · Austin, TX</p>
+        </div>
+      </article>
+
+      <article class="grid__item">
+        <div class="grid__img-wrap">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Barton Creek Remodel — Austin TX" loading="lazy" />
+        </div>
+        <div class="grid__info">
+          <h3>Barton Creek</h3>
+          <p>Full Remodel · Austin, TX</p>
+        </div>
+      </article>
+
+      <article class="grid__item">
+        <div class="grid__img-wrap">
+          <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800&q=80" alt="Lake Austin Contemporary" loading="lazy" />
+        </div>
+        <div class="grid__info">
+          <h3>Lake Austin Contemporary</h3>
+          <p>New Construction · Austin, TX</p>
+        </div>
+      </article>
+
+      <article class="grid__item">
+        <div class="grid__img-wrap">
+          <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&q=80" alt="Downtown Penthouse — Austin TX" loading="lazy" />
+        </div>
+        <div class="grid__info">
+          <h3>Downtown Penthouse</h3>
+          <p>New Construction · Austin, TX</p>
+        </div>
+      </article>
+
+      <article class="grid__item">
+        <div class="grid__img-wrap">
+          <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=80" alt="Spanish Oaks Contemporary" loading="lazy" />
+        </div>
+        <div class="grid__info">
+          <h3>Spanish Oaks Contemporary</h3>
+          <p>New Construction · Austin, TX</p>
+        </div>
+      </article>
+
+      <article class="grid__item grid__item--large">
+        <div class="grid__img-wrap">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80" alt="Stratford Hills Remodel — Austin TX" loading="lazy" />
+        </div>
+        <div class="grid__info">
+          <h3>Stratford Hills</h3>
+          <p>Full Remodel · Austin, TX</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="work__cta">
+      <a href="#contact" class="btn btn--primary">Start Your Project</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials">
+    <div class="section-header">
+      <p class="section-eyebrow">Client Stories</p>
+      <h2 class="section-title">What Our Clients Say</h2>
+    </div>
+    <div class="testimonials__grid">
+
+      <blockquote class="testimonial">
+        <p class="testimonial__quote">"Paula transformed our new construction from a house into a home that genuinely reflects our family. Her architectural background made all the difference — every detail was considered."</p>
+        <footer class="testimonial__author">
+          <strong>Sarah & Michael T.</strong>
+          <span>Zilker Modern · New Construction</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial">
+        <p class="testimonial__quote">"Working with Paula felt effortless. She listened to exactly what we wanted and delivered something far beyond what we imagined. Our Barton Creek home is now our favorite place to be."</p>
+        <footer class="testimonial__author">
+          <strong>Jennifer R.</strong>
+          <span>Barton Creek · Full Remodel</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial">
+        <p class="testimonial__quote">"Paula's process is seamless. From concept to completion, she managed everything with precision and kept us informed throughout. The result is stunning — every guest comments on it."</p>
+        <footer class="testimonial__author">
+          <strong>David & Lisa K.</strong>
+          <span>Spanish Oaks Contemporary</span>
+        </footer>
+      </blockquote>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <div class="about__image">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" alt="Paula Ables — Interior Designer, Austin TX" loading="lazy" />
+      </div>
+      <div class="about__content">
+        <p class="section-eyebrow">About Paula</p>
+        <h2 class="section-title">Precision Meets Livable Luxury</h2>
+        <p>Paula Ables is a Registered Interior Designer in Texas with over 10 years of architectural experience. Her firm, Paula Ables Interiors, operates as a different kind of interior design studio — one where every decision is intentional, every space is personal, and the result always feels like home.</p>
+        <p>Based in Austin, Texas, Paula and her team specialize in new construction and full remodels for discerning homeowners across Central Texas — from Zilker and Barton Creek to Westlake and beyond.</p>
+        <ul class="about__credentials">
+          <li>Registered Interior Designer (RID) · Texas</li>
+          <li>10+ Years Architectural Experience</li>
+          <li>Award-Winning Design Firm</li>
+          <li>Austin, TX · Serving Central Texas</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary">Work With Paula</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROCESS
+  ============================================================ -->
+  <section class="process" id="process">
+    <div class="section-header">
+      <p class="section-eyebrow">How It Works</p>
+      <h2 class="section-title">Our Process</h2>
+      <p class="section-sub">We make a complex process feel effortless.</p>
+    </div>
+    <div class="process__steps">
+      <div class="process__step">
+        <span class="process__num">01</span>
+        <h3>Discovery Call</h3>
+        <p>We start with a conversation — your lifestyle, vision, budget, and timeline. No pressure, just clarity.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">02</span>
+        <h3>Concept & Design</h3>
+        <p>We develop a full design concept: mood boards, space planning, material selections, and finish specifications.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">03</span>
+        <h3>Procurement</h3>
+        <p>We handle sourcing, ordering, and vendor coordination — so you don't have to manage a single invoice.</p>
+      </div>
+      <div class="process__step">
+        <span class="process__num">04</span>
+        <h3>Installation & Reveal</h3>
+        <p>We oversee installation and stage your final reveal. You walk in to a home that's ready to live in.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LEAD FORM
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__content">
+        <p class="section-eyebrow">Let's Talk</p>
+        <h2 class="section-title">Ready to Start Your Project?</h2>
+        <p>Tell us a little about what you're envisioning. We'll be in touch within one business day to schedule a complimentary discovery call.</p>
+        <div class="contact__details">
+          <p><strong>Office:</strong> 3534 Bee Cave Road, Ste 212<br>Austin, TX 78746</p>
+          <p><strong>Phone:</strong> <a href="tel:5126584534">512-658-4534</a></p>
+          <p><strong>Email:</strong> <a href="mailto:paula@paulaablesinteriors.com">paula@paulaablesinteriors.com</a></p>
+        </div>
+      </div>
+      <form class="contact__form" name="contact" method="POST" action="#">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="512-000-0000" />
+        </div>
+        <div class="form-group">
+          <label for="project">Project Type</label>
+          <select id="project" name="project">
+            <option value="" disabled selected>Select a project type</option>
+            <option>New Construction</option>
+            <option>Full Home Remodel</option>
+            <option>Kitchen Remodel</option>
+            <option>Bathroom Remodel</option>
+            <option>Room Refresh</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About Your Project</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe your project, timeline, and any details you'd like to share..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send My Project Details</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">Paula Ables Interiors</p>
+        <p>Award-winning residential interior design.<br>Austin, Texas.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__social">
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Paula Ables Interiors · Austin, TX · All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
